@@ -1,0 +1,25 @@
+/* Basic CSS for the app shell */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', 'Roboto', 'SF Pro Display', sans-serif;
+  background: #F8FAFC;
+  color: #334155;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px 0 rgba(16, 30, 54, 0.06);
+  padding: 1.5rem;
+}
+
+.pill {
+  border-radius: 9999px;
+  font-weight: 500;
+  padding: 0.25em 0.75em;
+  font-size: 0.875rem;
+}
